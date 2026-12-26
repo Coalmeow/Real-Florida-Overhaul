@@ -9,9 +9,18 @@
 - **1,727 real names**, 2,734 textures, 2,012 road sign models, 706 buildings and signs and 36 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
-## New in v3.1.0
+## New in v3.2.0
 
-![New in v3.1.0](docs/whats_new.jpg)
+![New in v3.2.0](docs/whats_new.jpg)
+
+- **Real iPhone v1.3.0, Real Apps VI v1.8.0, Real Brands VI v1.14.0, Real Miami Signs v2.3.1, Real South Florida v1.11.3.**
+- **iPhone 18 Pro Full-Glass Screen, Square Ring & Dynamic Island UI (Credit: [JustBlan1984](https://github.com/JustBlan1984)):** rounded full-glass screen (`prop_am_smartphone_01a.zft` + `le_screen_b_smartphone_01a.zdr`) closing the bezel gap, **46 stock-verified native `.zmt` layouts** (tighter status bar, rounded-square white selection ring, and 44 app headers moved below the Dynamic Island), **14 updated wallpapers**, **36 edge-cleaned square app icons**, and **2 new Cash App bank icons**.
+- **Porsche Macan (`astron`) Rear Lettering Fix:** corrected mirrored `PORSCHE` trunk badge on `astron_hi.zft` & `astron_mid.zft`.
+- **Basic Nike Dunk Low & Basic Sneakers Fix (13 New Textures):** replaced the Basic white/black Dunk Low diffuse (`62a00ee89d0209f6`) with crisp black Nike Swooshes + 3× `NIKE` tags, plus 12 Basic `033`/`059`/`057` sneaker masks and tongue tags.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.2.0.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first.
+
+## New in v3.1.0
 
 - **Real Miami Signs v2.3.0, Real Brands VI v1.13.0, Real South Florida v1.11.2, Real iPhone v1.2.2, Real Apps VI v1.7.2.**
 - **Global Far-Distance LOD & SLOD2 Upgrade:** rebuilt **48 distant city-block bundles** (22 SLOD1 + 26 SLOD2, 289 `.zdd`s total) + **28 new baked `far-signs` textures** so Cash App (daytime green `$`), 7-Eleven, Holiday Inn, Exxon, Marriott, Amazon, DHL, Kaseya Center, Nike, Nobu Miami, Fontainebleau, Loews, 1 Hotel, and more stay crisp from 80m out to 350m+.

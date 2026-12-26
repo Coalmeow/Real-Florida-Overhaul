@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.2.0] - 2026-12-26
+- **Real iPhone v1.3.0, Real Apps VI v1.8.0, Real Brands VI v1.14.0, Real Miami Signs v2.3.1, Real South Florida v1.11.3.**
+- **iPhone 18 Pro Screen, Bezel, Square Highlight Ring & Dynamic Island UI Overhaul (Credit: [JustBlan1984](https://github.com/JustBlan1984)):**
+  - Upgraded `prop_am_smartphone_01a.zft` and added rounded full-glass `le_screen_b_smartphone_01a.zdr` closing the screen-to-bezel gap so the display fills the rounded glass cleanly.
+  - Added **46 stock-verified native `.zmt` phone UI layouts** (using GTA VI's 32-bit JOAAT lookup hashes): smaller top status bar (`phone_home_main_onf7cxa.zmt`), white rounded-square selection ring (`phone_app_tile_ysmc48r.zmt`) with corner notification badges, and **44 app screen layouts** shifting app titles below the Dynamic Island (Weather, Contacts, Photos, Instagram, Property, News, Settings, Fitness, Uber, Messages, Reminders, Vehicles, Bank, and Crypto).
+  - Updated all **14 wallpapers** (6 iPhone + 8 Apps) to fit the tighter Dynamic Island top bar, cleaned edge artifacts on **36 square app icons**, and added **2 new Cash App icons** replacing the purple bank icon (`real_apps_vi_cashapp_premium.dgtex` & `_small.dgtex`).
+- **Porsche Macan (`astron`) Rear Lettering Fix:** fixed mirrored `PORSCHE` trunk badge X-coordinates on `astron_hi.zft` and `astron_mid.zft` so the rear badge reads `P O R S C H E` left-to-right cleanly beneath `Macan`.
+- **Basic Nike Dunk Low & Basic Sneaker Texture Fixes (13 New Textures):**
+  - Replaced the unmodded Basic white/black **Nike Dunk Low** diffuse (`62a00ee89d0209f6`), cleanly erasing both vanilla Eris chevrons, stamping solid black Nike Swooshes aligned 1:1 with the relief map, and replacing all three `ERIS` tags (insole, tongue patch, heel tab) with `NIKE`.
+  - Updated 2 Custom Dunk Low (`057`) tongue/heel tags (`ERIS` -> `NIKE`), 4 Basic `033` High Top Strap masks, and 6 Basic/Custom `059` Low Runner masks.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.2.0.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first.
+
 ## [3.1.0] - 2026-12-26
 - **Real Miami Signs v2.3.0, Real Brands VI v1.13.0, Real South Florida v1.11.2, Real iPhone v1.2.2, Real Apps VI v1.7.2.**
 - **Global Far-Distance LOD & SLOD2 Visibility Upgrade (80m to 350m+):**

@@ -1,7 +1,7 @@
 {
  "id": "Real Florida Overhaul",
  "title": "Real Florida Overhaul",
- "version": "3.1.0",
+ "version": "3.2.0",
  "whole": true,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -161,7 +161,7 @@
    ],
    "files": [],
    "count": 467,
-   "bytes": 843386912
+   "bytes": 843583520
   },
   {
    "id": "clothes",
@@ -181,8 +181,8 @@
     "mods/textures/real-brands/ammo"
    ],
    "files": [],
-   "count": 831,
-   "bytes": 379015744
+   "count": 842,
+   "bytes": 379955264
   },
   {
    "id": "names",
@@ -211,8 +211,8 @@
     "mods/stream/real-iphone"
    ],
    "files": [],
-   "count": 15,
-   "bytes": 3359824
+   "count": 62,
+   "bytes": 4331086
   },
   {
    "id": "phone",
@@ -229,8 +229,8 @@
     "scripts/lib/real_apps_vi_*.luau",
     "scripts/real_apps_vi.luau"
    ],
-   "count": 108,
-   "bytes": 11608325
+   "count": 110,
+   "bytes": 11629829
   }
  ],
  "roots": [
