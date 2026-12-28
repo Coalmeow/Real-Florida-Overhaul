@@ -9,6 +9,19 @@
 - **1,727 real names**, 2,880 textures, 2,012 road sign models, 735 buildings and signs and 61 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
+## New in v3.2.2
+
+- **Real Miami Signs v2.3.3, Real Brands VI v1.15.1, Real iPhone v1.3.2, Real Apps VI v1.8.2, Real South Florida v1.11.5.**
+- **Phones in missions and during calls:** the screen could turn white. All phones in the game share one screen, and it is the game's own again. The Dynamic Island now sits above the picture and no longer covers text. The picture has a slim black border, as before version 3.2.0. If you prefer the picture from edge to edge, copy it from `optional/edge-to-edge-phone` in the zip of the full version; phones in missions can then turn white again.
+- **App icons, start screens and the frame around the selected app** are square again on that screen.
+- **Air Jordan 1 in the shops:** the black and yellow pair on display carries the swoosh and NIKE on the tongue.
+- **Old badges no longer show through:** VAPID behind FORD on the Ranchero, PFISTER behind PORSCHE on the Macan, and rings and plates of the old logos on Toyota and Lexus.
+- **Steering wheels:** 17 cars had a hole behind the logo. It is closed. Four logos that looked crumpled are gone, the cover is plain there.
+- **Jaguar XE SV:** the badge had a hole in the middle and mirrored letters. Both are fixed.
+- **Clothes:** the game's old prints were still pressed into the cloth under 55 of our prints, for example ERIS under NIKE. They are gone, and ten more prints are no longer cut to the shape of the old logo.
+- **Optional radio stations:** their own pictures on the radio wheel are off now, because the game could crash while drawing them. The stations work without them.
+- **The installer** tells you when your VISE is older than 1.1.0, which can leave far buildings black and signs white, and when your launcher also has a Native version, where VISE cannot load signs, badges and pictures yet.
+
 ## New in v3.2.1
 
 - **Real Miami Signs v2.3.2, Real Brands VI v1.15.0, Real iPhone v1.3.1, Real Apps VI v1.8.1, Real South Florida v1.11.4.**
