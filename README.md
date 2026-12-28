@@ -6,12 +6,22 @@
 
 - **Zero `.rpf` or `.ttpf` game files modified** — uninstalling restores 100% stock GTA VI immediately.
 - **Uses VISE's own functions** instead of the memory-scanning name replacers that could crash the game.
-- **1,727 real names**, 2,734 textures, 2,012 road sign models, 706 buildings and signs and 36 cars with real badges.
+- **1,727 real names**, 2,880 textures, 2,012 road sign models, 735 buildings and signs and 61 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
-## New in v3.2.0
+## New in v3.2.1
 
-![New in v3.2.0](docs/whats_new.jpg)
+- **Real Miami Signs v2.3.2, Real Brands VI v1.15.0, Real iPhone v1.3.1, Real Apps VI v1.8.1, Real South Florida v1.11.4.**
+- **Randy's phone album:** the 18 car cards show the real cars with their real logos, for example Porsche 718 Cayman, Ferrari SF90 Stradale, Bugatti Divo and Dodge Viper. Idea, card list and texture keys by [retsamekohC](https://github.com/retsamekohC), thank you!
+- **Randy's WANTED board:** all 22 names on the whiteboard are the real cars, in his handwriting and in the same places. The names match the ones in the menus and on the map. Also by the plan of [retsamekohC](https://github.com/retsamekohC).
+- **640 pictures are sharper.** Red, orange and yellow edges were blocky, most of all from a distance: Exxon, Mobil, Santander, Tesla, Coca-Cola, Pepsi, Popeyes, Arby's and many more.
+- **Nike shoes:** the Air Jordan 1 High in the shop display and in red, white and black carries a clean swoosh. The white and black Dunk Low has smooth swooshes and NIKE on the sole, the heel and the insole.
+- **Cars:** EXPLORER instead of MONTAGNE on the hood of the Ford Explorer, also on both extra hoods. The Italdesign Zerouno has its own badge and ITALDESIGN on the back, instead of a Lamborghini shield on top of the old badge, also on the steering wheel and the extra hoods.
+- **7-Eleven sign in Key Largo:** no bright strip next to the logo any more, and the old 24/7 lines no longer show through.
+- **Hard Rock Stadium:** the far picture of the stadium is the game's own again, because a player saw the stadium turn black.
+- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.
+
+## New in v3.2.0
 
 - **Real iPhone v1.3.0, Real Apps VI v1.8.0, Real Brands VI v1.14.0, Real Miami Signs v2.3.1, Real South Florida v1.11.3.**
 - **iPhone 18 Pro Full-Glass Screen, Square Ring & Dynamic Island UI (Credit: [JustBlan1984](https://github.com/JustBlan1984)):** rounded full-glass screen (`prop_am_smartphone_01a.zft` + `le_screen_b_smartphone_01a.zdr`) closing the bezel gap, **46 stock-verified native `.zmt` layouts** (tighter status bar, rounded-square white selection ring, and 44 app headers moved below the Dynamic Island), **14 updated wallpapers**, **36 edge-cleaned square app icons**, and **2 new Cash App bank icons**.
@@ -260,7 +270,7 @@ The full list is in the [changelog](CHANGELOG.md).
 - **All 18 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** · **Phone** *(Contacts)* · **Settings**
 - **NEW In-App Branding & Miami Wallpapers:** Replaces **Cash App** tiled background & HUD `$`, **Coinbase** blue splash screen, **AAA Roadside** avatar, and all **8** stock phone wallpapers with **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers!
 
-### 4. Real Brands VI (`v1.11.1`): 1,123 car, gun and clothing names, 1,124 textures and 36 cars with new badges
+### 4. Real Brands VI (`v1.15.0`): 1,123 car, gun and clothing names, 1,203 textures and 61 cars with new badges
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 - **82 Real 3D Car Badges + Chevrolet Tachometer Gauge Cluster (`mods\textures\real-brands\badges\` — 83 `.dgtex`):** Physical emblem overrides across **18 brands** (**Ford, Dodge/Ram, Chevrolet/Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW/M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) PLUS the **Chevrolet** gauge cluster replacing `DECLASSE`.
@@ -278,7 +288,7 @@ The five Miami stations are still in the pack, but they can crash the game while
 
 ## Requirements
 - GTA VI build **1.0.2.1** (offline / story mode only)
-- **VISE 0.9.5 or newer**, 0.9.7 recommended (`vise_core.dll`, `plugins\vise-luau.asi`, `plugins\vise-textures.asi`, `plugins\vise-vfs.asi`) on **VODKA**, **Tequila**, **larp** or **VIctory** *(does NOT use ViceHook)*
+- **VISE 1.0.0 or newer**, because older versions load at most 1,024 MB of pictures and leave out the rest (`vise_core.dll`, `plugins\vise-luau.asi`, `plugins\vise-textures.asi`, `plugins\vise-vfs.asi`) on **VODKA**, **Tequila**, **larp** or **VIctory** *(does NOT use ViceHook)*
 
 ---
 
@@ -304,5 +314,9 @@ Open `Install.bat` and press **Uninstall**.
 
 ## License
 MIT License for the scripts and original artwork, see [LICENSE](LICENSE). The road signs, car decals and other replaced textures and models are edited versions of the game's own files or built on its file formats, so parts of them belong to Rockstar Games. Brand, venue and agency names belong to their owners. Fan-made, non-commercial, for offline single-player use only.
+
+## Credits
+
+- **[retsamekohC](https://github.com/retsamekohC)**: the idea, the card list and the texture keys for Randy's phone album and his WANTED board.
 
 portwatch-verify-p3gyi7ztprsy

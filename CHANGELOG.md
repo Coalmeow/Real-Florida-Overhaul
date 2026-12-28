@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.2.1] - 2026-12-27
+- **Real Miami Signs v2.3.2, Real Brands VI v1.15.0, Real iPhone v1.3.1, Real Apps VI v1.8.1, Real South Florida v1.11.4.**
+- **Randy's phone album:** the 18 car cards show the real cars with their real logos, for example Porsche 718 Cayman, Ferrari SF90 Stradale, Bugatti Divo and Dodge Viper. Idea, card list and texture keys by [retsamekohC](https://github.com/retsamekohC), thank you!
+- **Randy's WANTED board:** all 22 names on the whiteboard are the real cars, in his handwriting and in the same places. The names match the ones in the menus and on the map. Also by the plan of [retsamekohC](https://github.com/retsamekohC).
+- **640 pictures are sharper.** Red, orange and yellow edges were blocky, most of all from a distance: Exxon, Mobil, Santander, Tesla, Coca-Cola, Pepsi, Popeyes, Arby's and many more.
+- **Nike shoes:** the Air Jordan 1 High in the shop display and in red, white and black carries a clean swoosh. The white and black Dunk Low has smooth swooshes and NIKE on the sole, the heel and the insole.
+- **Cars:** EXPLORER instead of MONTAGNE on the hood of the Ford Explorer, also on both extra hoods. The Italdesign Zerouno has its own badge and ITALDESIGN on the back, instead of a Lamborghini shield on top of the old badge, also on the steering wheel and the extra hoods.
+- **7-Eleven sign in Key Largo:** no bright strip next to the logo any more, and the old 24/7 lines no longer show through.
+- **Hard Rock Stadium:** the far picture of the stadium is the game's own again, because a player saw the stadium turn black.
+- **The installer** tells you when LARP 0.9 cannot see VISE, and when the launcher is on drive G:, where car badges, signs and shoes cannot load.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.2.1.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first.
+
 ## [3.2.0] - 2026-12-26
 - **Real iPhone v1.3.0, Real Apps VI v1.8.0, Real Brands VI v1.14.0, Real Miami Signs v2.3.1, Real South Florida v1.11.3.**
 - **iPhone 18 Pro Screen, Bezel, Square Highlight Ring & Dynamic Island UI Overhaul (Credit: [JustBlan1984](https://github.com/JustBlan1984)):**

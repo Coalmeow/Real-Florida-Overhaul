@@ -1,7 +1,7 @@
 {
  "id": "Real Florida Overhaul",
  "title": "Real Florida Overhaul",
- "version": "3.2.0",
+ "version": "3.2.1",
  "whole": true,
  "done": "Done. Start the game to see everything.",
  "parts": [
@@ -75,8 +75,8 @@
     "mods/textures/real-miami/arena"
    ],
    "files": [],
-   "count": 1585,
-   "bytes": 1597911472
+   "count": 1580,
+   "bytes": 1596577712
   },
   {
    "id": "far",
@@ -160,8 +160,8 @@
     "mods/textures/real-brands/vehicles"
    ],
    "files": [],
-   "count": 467,
-   "bytes": 843583520
+   "count": 480,
+   "bytes": 883909936
   },
   {
    "id": "clothes",
@@ -181,23 +181,26 @@
     "mods/textures/real-brands/ammo"
    ],
    "files": [],
-   "count": 842,
-   "bytes": 379955264
+   "count": 847,
+   "bytes": 381235776
   },
   {
    "id": "names",
    "name": "Car, gun and clothing names",
    "names": true,
    "needs": [
-    "vise-luau.asi"
+    "vise-luau.asi",
+    "vise-textures.asi"
    ],
-   "folders": [],
+   "folders": [
+    "mods/textures/real-brands/randy"
+   ],
    "files": [
     "scripts/lib/real_brands_vi_*.luau",
     "scripts/real_brands_vi.luau"
    ],
-   "count": 2,
-   "bytes": 123472
+   "count": 21,
+   "bytes": 4024400
   },
   {
    "id": "iphone",
