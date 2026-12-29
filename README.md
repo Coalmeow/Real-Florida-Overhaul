@@ -9,6 +9,14 @@
 - **1,727 real names**, 2,880 textures, 2,012 road sign models, 735 buildings and signs and 61 cars with real badges.
 - **Modular by design** — toggle or delete any individual module, category, or signage subfolder anytime.
 
+## New in v3.2.3
+
+- **Real Miami Signs v2.3.4, Real Brands VI v1.16.0, Real iPhone v1.3.3, Real Apps VI v1.8.3, Real South Florida v1.11.6.**
+- **Please update VISE to 1.2.1 or newer.** It fixes far buildings that turn black, and it should also help with signs and car badges that stay white. The installer tells you when your version is older.
+- **Car names in Simplified Chinese:** when the game runs in Simplified Chinese, 342 car and motorcycle names are shown in Chinese, for example 丰田 凯美瑞 and 福特 野马. Made by [Coalmeow](https://github.com/Coalmeow), thank you! To keep English names, set `Config.language = "en"` in `scripts/lib/user_real_brands_vi.luau`.
+- **Men's Air Jordan 1 and two more men's pairs:** they use pictures that the game does not expect on them, so they could stay blank or blurry. With VISE 1.2.1 or newer the game is told to load those pictures together with the shoe.
+- **Eight storefronts and the train** get the same list of pictures to load, so door stickers and signs should no longer stay blank.
+
 ## New in v3.2.2
 
 - **Real Miami Signs v2.3.3, Real Brands VI v1.15.1, Real iPhone v1.3.2, Real Apps VI v1.8.2, Real South Florida v1.11.5.**
@@ -302,7 +310,7 @@ The five Miami stations are still in the pack, but they can crash the game while
 
 ## Requirements
 - GTA VI build **1.0.2.1** (offline / story mode only)
-- **VISE 1.0.0 or newer**, because older versions load at most 1,024 MB of pictures and leave out the rest (`vise_core.dll`, `plugins\vise-luau.asi`, `plugins\vise-textures.asi`, `plugins\vise-vfs.asi`) on **VODKA**, **Tequila**, **larp** or **VIctory** *(does NOT use ViceHook)*
+- **VISE 1.2.1 or newer.** Older versions can leave far buildings black and signs and car badges white, and versions before 1.0.0 load at most 1,024 MB of pictures and leave out the rest (`vise_core.dll`, `plugins\vise-luau.asi`, `plugins\vise-textures.asi`, `plugins\vise-vfs.asi`) on **VODKA**, **Tequila**, **larp** or **VIctory** *(does NOT use ViceHook)*
 
 ---
 

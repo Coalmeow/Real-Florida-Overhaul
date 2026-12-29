@@ -1,7 +1,13 @@
 # Changelog
 
-## [Unreleased]
-- **Real Brands VI v1.16.0:** vehicle makes and model names now switch automatically to Simplified Chinese when GTA VI is set to Simplified Chinese (`Config.language = "auto"`, or force `"en"` / `"zh"` in `user_real_brands_vi.luau`). Model names with an established Chinese name use it and alphanumeric model badges stay as they are; gun names, clothing names and names baked into textures are unchanged.
+## [3.2.3] - 2026-12-29
+- **Real Miami Signs v2.3.4, Real Brands VI v1.16.0, Real iPhone v1.3.3, Real Apps VI v1.8.3, Real South Florida v1.11.6.**
+- **Please update VISE to 1.2.1 or newer.** It fixes far buildings that turn black, and it should also help with signs and car badges that stay white. The installer tells you when your version is older.
+- **Car names in Simplified Chinese:** when the game runs in Simplified Chinese, 342 car and motorcycle names are shown in Chinese, for example 丰田 凯美瑞 and 福特 野马. Made by [Coalmeow](https://github.com/Coalmeow), thank you! To keep English names, set `Config.language = "en"` in `scripts/lib/user_real_brands_vi.luau`.
+- **Men's Air Jordan 1 and two more men's pairs:** they use pictures that the game does not expect on them, so they could stay blank or blurry. With VISE 1.2.1 or newer the game is told to load those pictures together with the shoe.
+- **Eight storefronts and the train** get the same list of pictures to load, so door stickers and signs should no longer stay blank.
+
+**Lite version:** `Real-Florida-Overhaul-Lite-v3.2.3.zip` is the same pack under 500 MB. `docs/LITE.md` lists what goes in first.
 
 ## [3.2.2] - 2026-12-28
 - **Real Miami Signs v2.3.3, Real Brands VI v1.15.1, Real iPhone v1.3.2, Real Apps VI v1.8.2, Real South Florida v1.11.5.**
