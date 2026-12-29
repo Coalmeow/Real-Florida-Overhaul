@@ -1,5 +1,8 @@
 # Changelog
 
+## [Unreleased]
+- **Real Brands VI v1.16.0:** vehicle makes and model names now switch automatically to Simplified Chinese when GTA VI is set to Simplified Chinese (`Config.language = "auto"`, or force `"en"` / `"zh"` in `user_real_brands_vi.luau`). Model names with an established Chinese name use it and alphanumeric model badges stay as they are; gun names, clothing names and names baked into textures are unchanged.
+
 ## [3.2.2] - 2026-12-28
 - **Real Miami Signs v2.3.3, Real Brands VI v1.15.1, Real iPhone v1.3.2, Real Apps VI v1.8.2, Real South Florida v1.11.5.**
 - **Phones in missions and during calls:** the screen could turn white. All phones in the game share one screen, and it is the game's own again. The Dynamic Island now sits above the picture and no longer covers text. The picture has a slim black border, as before version 3.2.0. If you prefer the picture from edge to edge, copy it from `optional/edge-to-edge-phone` in the zip of the full version; phones in missions can then turn white again.
