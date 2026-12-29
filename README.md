@@ -283,7 +283,7 @@ The full list is in the [changelog](CHANGELOG.md).
 - **All 18 Stock GTA VI Phone Apps Rebranded:** **Uber** *(RydeMe)* · **Cash App** *(BuckMe)* · **WhatsApp** *(WhatUp)* · **Instagram** *(Snapmatic)* · **ChatGPT** *(WAiNK)* · **The Weather Channel** *(Weather)* · **Miami Herald** *(News)* · **Google Maps** *(Map)* · **Photos** *(Gallery)* · **Pro Camera** *(Camera)* · **Apple Fitness** *(Fitness)* · **Tinder** *(Dating)* · **Coinbase** *(DacityCoin)* · **Zillow** *(Real Estate)* · **AAA Roadside** *(Scooter Bros)* · **iOS Reminders** · **Phone** *(Contacts)* · **Settings**
 - **NEW In-App Branding & Miami Wallpapers:** Replaces **Cash App** tiled background & HUD `$`, **Coinbase** blue splash screen, **AAA Roadside** avatar, and all **8** stock phone wallpapers with **Miami Vice Sunset** & **Brickell Neon Skyline** wallpapers!
 
-### 4. Real Brands VI (`v1.15.0`): 1,123 car, gun and clothing names, 1,203 textures and 61 cars with new badges
+### 4. Real Brands VI (`v1.16.0`): 1,123 car, gun and clothing names, 1,203 textures and 61 cars with new badges
 ![Real 3D Car Badges Preview](docs/badges_preview.png)
 ![Miami Sports Jerseys & Real Ammo Boxes Preview](docs/jerseys_ammo_preview.png)
 - **82 Real 3D Car Badges + Chevrolet Tachometer Gauge Cluster (`mods\textures\real-brands\badges\` — 83 `.dgtex`):** Physical emblem overrides across **18 brands** (**Ford, Dodge/Ram, Chevrolet/Corvette, Cadillac, Lamborghini, Porsche, Mitsubishi, Buick, Ferrari, Honda, BMW/M, Toyota, Land Rover, Audi R8, Jaguar, Kawasaki, Ducati, Hummer**) PLUS the **Chevrolet** gauge cluster replacing `DECLASSE`.
@@ -292,6 +292,7 @@ The full list is in the [changelog](CHANGELOG.md).
 - **45 Vehicle Manufacturers (45 primary HUD hashes + 74 opt-in secondary):** Toyota, Ferrari, Lamborghini, Mercedes-Benz, Porsche, BMW, Audi, Cadillac, Chevrolet, Dodge, Ford, Honda, Nissan, Tesla, McLaren, Bugatti, Rolls-Royce, Bentley, Aston Martin, Jaguar, Jeep, Land Rover, Lexus, Infiniti, Maserati, Pagani, Pontiac, Chrysler, Buick, Lincoln, Hummer, Mitsubishi, Hyundai, Volvo, Holden, Volkswagen, MINI, Fisker, Koenigsegg, Harley-Davidson, Kawasaki, Suzuki, Ducati
 - **Clothes and jerseys (228):** brand prints from Nike, Adidas, Versace, Gucci, Louis Vuitton and more, and Heat, Dolphins, Marlins, Inter Miami and college kits
 - **Real vehicle names:** short names while driving and full names on the map, such as Honda XL250, '90 Nissan Skyline GT-R, Lamborghini Aventador SV and Lexus IS 300
+- **Simplified Chinese vehicle names:** when GTA VI is set to Simplified Chinese, vehicle makes and model names with an established Chinese name switch automatically (for example 丰田 凯美瑞, 本田 雅阁, 保时捷 911 (992), 福特 野马), while alphanumeric model codes and badges without a settled Chinese name stay as they are. Set `Config.language = "en"` in `scripts/lib/user_real_brands_vi.luau` to force English vehicle names, or `"zh"` to force Simplified Chinese. Gun and clothing names and names baked into textures (Randy's car cards, the WANTED board, 3D badges) are unchanged.
 - **Real gun names:** Glock, Beretta, Colt, HK, Remington, Desert Eagle .50 AE, FN P90, MAC-11, SPAS-12, FN FAL and more
 
 #### Real Miami Radio (experimental, off by default)
